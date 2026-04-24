@@ -107,7 +107,7 @@ DELETE FROM users WHERE point <= 0;
 
 ---
 
-## 5. JOIN의 끝판왕 (종합 조회)
+## 5. JOIN 종합 조회
 위에서 연습한 데이터를 바탕으로 누가, 어떤 책을, 언제 빌렸고, 현재 재고는 몇 개인지 한눈에 봅니다.
 
 ```sql
@@ -115,7 +115,7 @@ DELETE FROM users WHERE point <= 0;
 INSERT INTO rentals (user_id, book_id, rental_date) VALUES (1, 1, CURDATE());
 INSERT INTO rentals (user_id, book_id, rental_date) VALUES (2, 2, CURDATE());
 
--- 대망의 3개 테이블 JOIN
+-- 3개 테이블 JOIN
 SELECT 
     u.id AS '회원번호',
     u.name AS '회원명',
