@@ -44,9 +44,7 @@ CREATE TABLE rentals (
 
 ---
 
-## 2. INSERT 연습 (두 가지 방식)
-
-### **방식 A: 속성(Column)을 명시하는 방법 (권장)**
+## 2. INSERT 연습
 어떤 컬럼에 어떤 값을 넣을지 명확하며, 순서가 바뀌어도 상관없고 일부(기본값이 있는 경우)를 생략할 수 있습니다.
 ```sql
 -- 전체 컬럼 명시
@@ -57,17 +55,6 @@ INSERT INTO users (name, email) VALUES ('이영희', 'young@naver.com');
 
 -- 순서를 바꿔서 입력
 INSERT INTO books (author, title, stock) VALUES ('남궁성', '자바의 정석', 10);
-```
-
-### **방식 B: 속성을 생략하는 방법**
-테이블의 **모든 컬럼** 값을 **생성된 순서대로** 다 적어야 합니다. 하나라도 빠지면 에러가 납니다. (`id`가 `AUTO_INCREMENT`인 경우 보통 `NULL`이나 `0`을 넣습니다.)
-```sql
--- 순서대로: id(NULL), name, email, point
-INSERT INTO users VALUES (NULL, '박민수', 'min@daum.net', 50);
-
--- 순서대로: id(NULL), title, author, stock
-INSERT INTO books VALUES (NULL, 'MySQL 입문', '이것이', 3);
-INSERT INTO books VALUES (NULL, '클린 코드', '로버트 마틴', 0);
 ```
 
 ---
